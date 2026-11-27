@@ -45,7 +45,7 @@
 </td>
 
 <td align="center">
-<a href="mailto:k.sreedhayan@gmail.com">
+<a href="mailto:">
 <img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=00F0FF" alt="Email"/>
 </a>
 </td>
